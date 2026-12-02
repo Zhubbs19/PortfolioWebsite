@@ -1,6 +1,6 @@
 import './App.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import { BPQuestSystemCard, ReactorLevelDesignCard, StepAheadCard, RerunTVCard } from "./Card/Card";
+import { BPQuestSystemCard, ReactorLevelDesignCard, StepAheadCard } from "./Card/Card";
 import { Link } from "react-router-dom";
 import { Grid, Container, Box, Button } from "@mui/material";
 import Image2Img from '../Images/Homepage/image2.png';
@@ -49,16 +49,14 @@ function App() {
             justifyContent="center" 
             alignItems="stretch"
           >
-            <Grid item xs={12} sm={6} md={3}>
+            <Grid item xs={12} sm={6} md={4}>
               <StepAheadCard />
             </Grid>
-            <Grid item xs={12} sm={6} md={3}>
-              <RerunTVCard />
-            </Grid>
-            <Grid item xs={12} sm={6} md={3}>
+            {/* RerunTV hidden for now: re-add RerunTVCard here (and set md back to 3) to show it */}
+            <Grid item xs={12} sm={6} md={4}>
               <BPQuestSystemCard />
             </Grid>
-            <Grid item xs={12} sm={6} md={3}>
+            <Grid item xs={12} sm={6} md={4}>
               <ReactorLevelDesignCard />
             </Grid>
           </Grid>

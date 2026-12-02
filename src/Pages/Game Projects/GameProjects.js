@@ -1,6 +1,6 @@
 import EscapeRoomCard, {
   WVQuestCard, CartSmashCard, ApplachianSeedCard, WeatheredHomeCard,
-  StepAheadCard, RerunTVCard, ReactorLevelDesignCard, BPQuestSystemCard, DataTypesModCard
+  StepAheadCard, ReactorLevelDesignCard, BPQuestSystemCard, DataTypesModCard
 } from "../../Components/Card/Card";
 import '../../Components/App.css';
 import '../../Components/Card/Card.css';
@@ -21,9 +21,11 @@ function GameProjects() {
             <Grid item xs={12} sm={6} md={4}>
               <StepAheadCard />
             </Grid>
+            {/* RerunTV hidden for now
             <Grid item xs={12} sm={6} md={4}>
               <RerunTVCard />
             </Grid>
+            */}
             <Grid item xs={12} sm={6} md={4}>
               <ReactorLevelDesignCard />
             </Grid>
