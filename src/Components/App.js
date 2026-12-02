@@ -52,7 +52,7 @@ function App() {
             <Grid item xs={12} sm={6} md={4}>
               <StepAheadCard />
             </Grid>
-            {/* RerunTV hidden for now: re-add RerunTVCard here (and set md back to 3) to show it */}
+            {/* RerunTV hidden while its project page is reworked: re-add RerunTVCard here (and set md back to 3) to show it */}
             <Grid item xs={12} sm={6} md={4}>
               <BPQuestSystemCard />
             </Grid>

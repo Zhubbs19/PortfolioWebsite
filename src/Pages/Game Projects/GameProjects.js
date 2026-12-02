@@ -21,7 +21,7 @@ function GameProjects() {
             <Grid item xs={12} sm={6} md={4}>
               <StepAheadCard />
             </Grid>
-            {/* RerunTV hidden for now
+            {/* RerunTV hidden while its project page is reworked
             <Grid item xs={12} sm={6} md={4}>
               <RerunTVCard />
             </Grid>

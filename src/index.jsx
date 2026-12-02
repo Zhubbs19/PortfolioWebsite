@@ -11,7 +11,7 @@ import CartSmash from './Pages/Games/CartSmash';
 import EscapeRoom from './Pages/Games/EscapeRoom';
 import WeatheredHome from './Pages/Games/WeatheredHome';
 import StepAhead from './Pages/Games/StepAhead';
-// RerunTV hidden for now
+// RerunTV hidden while its project page is reworked
 // import RerunTV from './Pages/Games/RerunTV';
 import ReactorLevelDesign from './Pages/Games/ReactorLevelDesign';
 import BPQuestSystem from './Pages/Games/BPQuestSystem';
@@ -61,7 +61,7 @@ const router = createHashRouter([
     path: "StepAhead",
     element: <StepAhead />,
   },
-  // RerunTV hidden for now
+  // RerunTV hidden while its project page is reworked
   // {
   //   path: "RerunTV",
   //   element: <RerunTV />,
